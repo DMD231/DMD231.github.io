@@ -2,6 +2,8 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { parts, categoryLabels, Part } from '@/data/parts';
 import { resolveImage } from '@/data/images';
+import { partPriceInfo, formatRub, getLiveImage, storesLabel } from '@/data/live';
+import { BuyButton, LiveStamp, OfferList, SavingsBadge } from '@/components/market';
 
 export function generateStaticParams() {
   return parts.map((p) => ({ id: p.id }));
@@ -44,7 +46,7 @@ function Bundle({ part }: { part: Part }) {
                 <span className="block truncate text-[14px] font-bold">{p.name}</span>
                 <span className="spec-mono text-[11px] text-[#6f6e69]">{categoryLabels[p.category]}</span>
               </span>
-              <span className="ml-auto whitespace-nowrap font-mono text-[13px] font-bold sm:text-[14px]">{p.priceRub.toLocaleString('ru-RU')} ₽</span>
+              <span className="ml-auto whitespace-nowrap font-mono text-[13px] font-bold sm:text-[14px]">{formatRub(partPriceInfo(p).price)}</span>
             </Link>
           );
         })}
@@ -59,6 +61,8 @@ export default async function PartPage({ params }: { params: Promise<{ id: strin
   const part = parts.find((p) => p.id === id);
   if (!part) notFound();
   const img = resolveImage(part);
+  const livePhoto = getLiveImage(part.id);
+  const info = partPriceInfo(part);
   const related = parts.filter((p) => p.category === part.category && p.id !== part.id).slice(0, 3);
 
   return (
@@ -74,22 +78,31 @@ export default async function PartPage({ params }: { params: Promise<{ id: strin
             <img src={img.src} alt={part.name} style={{ objectPosition: img.pos }} className="h-full w-full object-cover" />
           </div>
           <p className="spec-mono mt-2 text-[11px] uppercase tracking-[0.12em] text-[#6f6e69]">
-            {part.image ? 'Фото: официальный сайт производителя' : 'Фото: иллюстрация категории'} · цены РФ-магазинов 2026
+            {livePhoto ? 'Фото: магазин, обновляется парсером' : part.image ? 'Фото: официальный сайт производителя' : 'Фото: иллюстрация категории'} - цены магазинов РФ
           </p>
         </div>
 
         <div className="card h-fit p-6 lg:sticky lg:top-[76px]">
           <span className="chip bg-[#f4f3f0] text-[#141412]">{categoryLabels[part.category]}</span>
           <h1 className="h-display mt-3 text-[26px] md:text-[30px]">{part.name}</h1>
-          <p className="spec-mono mt-2 text-[12px] text-[#6f6e69]">★ {part.rating} · {part.reviews} отзывов</p>
-          <p className="mt-4 font-mono text-[32px] font-bold tracking-tight">{part.priceRub.toLocaleString('ru-RU')} ₽</p>
+          <p className="spec-mono mt-2 text-[12px] text-[#6f6e69]">★ {part.rating} - {part.reviews} отзывов</p>
+          <div className="mt-4 flex flex-wrap items-end gap-2">
+            <p className="font-mono text-[32px] font-bold tracking-tight">{formatRub(info.price)}</p>
+            {info.live && info.price < info.basePrice && (
+              <p className="font-mono text-[15px] text-[#6f6e69] line-through">{formatRub(info.basePrice)}</p>
+            )}
+            <SavingsBadge savings={info.savings} />
+          </div>
+          <div className="mt-2 flex flex-wrap items-center gap-2">
+            <LiveStamp updatedAt={info.live ? info.updatedAt : null} />
+            {info.offers.length > 0 && <span className="spec-mono text-[11px] text-[#6f6e69]">{storesLabel(info.offers.length)}</span>}
+          </div>
           <div className="mt-4 space-y-2">
             {part.officialUrl && (
-              <a href={part.officialUrl} target="_blank" className="btn-ghost w-full">Страница производителя →</a>
+              <a href={part.officialUrl} target="_blank" className="btn-ghost w-full">Страница производителя</a>
             )}
-            {part.stores.map((s) => (
-              <a key={s.store} href={s.url} target="_blank" className="btn-primary w-full">Купить: {s.store} →</a>
-            ))}
+            <BuyButton offer={info.best} className="btn-primary w-full" />
+            <OfferList offers={info.offers} updatedAt={info.updatedAt} className="pt-1" />
           </div>
           <p className="mt-5 border-l-2 border-[#ff4d00] pl-3 text-[14px] italic text-[#6f6e69]">«{part.reviewSnippet}»</p>
           <p className="spec-mono mt-1 pl-[14px] text-[10px] uppercase tracking-[0.1em] text-[#6f6e69]">Вердикт редакции</p>
@@ -125,13 +138,13 @@ export default async function PartPage({ params }: { params: Promise<{ id: strin
             {(part.quotes ?? []).map((q, i) => (
               <blockquote key={i} className="card p-5">
                 <p className="text-[15px] leading-relaxed">«{q.text}»</p>
-                <cite className="spec-mono mt-3 block text-[11px] uppercase not-italic tracking-[0.1em] text-[#6f6e69]">— {q.source}</cite>
+                <cite className="spec-mono mt-3 block text-[11px] uppercase not-italic tracking-[0.1em] text-[#6f6e69]">- {q.source}</cite>
               </blockquote>
             ))}
           </div>
         ) : (
           <p className="mt-4 max-w-2xl rounded-2xl border border-dashed border-[#e3e1da] p-5 text-[14px] text-[#6f6e69]">
-            Открытых отзывов именно на эту модель не нашли — если летал на ней, расскажи в чате пилотов.
+            Открытых отзывов именно на эту модель не нашли - если летал на ней, расскажи в чате пилотов.
             Пока ориентируйся на вердикт редакции и рейтинг {part.rating} ({part.reviews} оценок).
           </p>
         )}
@@ -151,7 +164,7 @@ export default async function PartPage({ params }: { params: Promise<{ id: strin
                   </div>
                   <div className="p-4">
                     <p className="truncate text-[14px] font-bold">{p.name}</p>
-                    <p className="mt-1 font-mono text-[15px] font-bold">{p.priceRub.toLocaleString('ru-RU')} ₽</p>
+                    <p className="mt-1 font-mono text-[15px] font-bold">{formatRub(partPriceInfo(p).price)}</p>
                   </div>
                 </Link>
               );

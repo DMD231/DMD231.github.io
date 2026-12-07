@@ -1,0 +1,338 @@
+{
+  "updatedAt": "2026-12-06T19:53:26.845Z",
+  "parts": {
+    "frame-geprc-mk5x": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "MyDrone",
+          "url": "https://mydrone.ru/rama-geprc-gep-mk5-o4-pro-wide-x-dc/?variation_id=13864",
+          "priceRub": 8077,
+          "title": "Рама GEPRC GEP-MK5 O4 Pro Wide X / DC (Оранжевый)",
+          "image": "https://mydrone.ru/images/thumbnails/540/540/detailed/139/GEPRC-GEP-MK5-O4-Pro-Wide-X-Frame.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    },
+    "frame-7-long": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "MyDrone",
+          "url": "https://mydrone.ru/rama-geprc-gep-moz7-v2/",
+          "priceRub": 12970,
+          "title": "Рама GEPRC GEP-MOZ7 V2",
+          "image": "https://mydrone.ru/images/thumbnails/540/540/detailed/138/GEPRC-GEP-MOZ7-V2-Frame.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    },
+    "frame-65-whoop": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "MyDrone",
+          "url": "https://mydrone.ru/rama-kvadrokoptera-mobula6-happymodel/",
+          "priceRub": 389,
+          "title": "Рама квадрокоптера Mobula6 (Happymodel)",
+          "image": "https://mydrone.ru/images/thumbnails/540/540/detailed/132/%D0%A0%D0%B0%D0%BC%D0%B0-%D0%BA%D0%B2%D0%B0%D0%B4%D1%80%D0%BE%D0%BA%D0%BE%D0%BF%D1%82%D0%B5%D1%80%D0%B0-Mobula6-Happymodel-main.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    },
+    "stack-f722-45a": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "MyDrone",
+          "url": "https://mydrone.ru/stek-geprc-taker-f722-bls-60a-v2/",
+          "priceRub": 10177,
+          "title": "Стек GEPRC TAKER F722 BLS 60A V2",
+          "image": "https://mydrone.ru/images/thumbnails/540/540/detailed/132/GEPRC-TAKER-F722-BLS-60A-V2-STACK.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    },
+    "fc-foxeer-f722": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "iDrone",
+          "url": "https://idrone.ru/shop/fpv/komponenty-dlya-sborki-koptera/poletnye-kontrollery/poletnyy-kontroller-foxeer-f722-v4-mini-mpu6000/",
+          "priceRub": 6190,
+          "title": "Полетный контроллер Foxeer F722 v4 Mini MPU6000",
+          "image": "https://idrone.ru/images/thumbnails/480/480/detailed/122/Foxeer-F722-V4-Mini-Flight-Controller-2020mm-BetaFlight.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        },
+        {
+          "store": "MyDrone",
+          "url": "https://mydrone.ru/poletnyy-kontroller-foxeer-f722-v4-mini-mpu6000/",
+          "priceRub": 9009,
+          "title": "Полётный контроллер Foxeer F722 V4 Mini MPU6000",
+          "image": "https://mydrone.ru/images/thumbnails/540/540/detailed/140/Foxeer-F722-V4-Mini-MPU6000-Flight_Controller.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    },
+    "esc-foxeer-65a": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "MyDrone",
+          "url": "https://mydrone.ru/regulyator-oborotov-foxeer-reaper-f4-128k-65a-bl32-4v1-940v-esc-30.5x30.5-m3/",
+          "priceRub": 12830,
+          "title": "Регулятор оборотов Foxeer Reaper F4 128K 65A BL32 4в1 9-40В ESC 30,5x30,5 M3",
+          "image": "https://mydrone.ru/images/thumbnails/540/540/detailed/118/Foxeer-Reaper-F4-128K-65A-9-40V-30.5-30.5mm.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    },
+    "props-gemfan-51466": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "MyDrone",
+          "url": "https://mydrone.ru/propellery-gemfan-hurricane-51466-v2-3-lopastnye-m5-2cw2ccw/",
+          "priceRub": 367,
+          "title": "Пропеллеры Gemfan Hurricane 51466 V2 3-лопастные (M5) (2CW+2CCW)",
+          "image": "https://mydrone.ru/images/thumbnails/540/540/detailed/129/Gemfan-Hurricane-51466-3-V2-Pink-_2CW_2CCW_.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    },
+    "cam-foxeer-predator": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "iDrone",
+          "url": "https://idrone.ru/shop/fpv/komponenty-dlya-sborki-koptera/fpv-oborudovanie/fpv-kamera-foxeer-predator-5-nano-racing-super-wdr-4ms-red/",
+          "priceRub": 5290,
+          "title": "FPV камера Foxeer Predator 5 Nano Racing Super WDR 4ms (Red)",
+          "image": "https://idrone.ru/images/thumbnails/480/480/detailed/118/Foxeer-Nano-Predator-5-connector-red.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        },
+        {
+          "store": "MyDrone",
+          "url": "https://mydrone.ru/fpv-kamera-foxeer-nano-predator-5-connector/",
+          "priceRub": 5649,
+          "title": "FPV Камера Foxeer Nano Predator 5 (С коннектором)",
+          "image": "https://mydrone.ru/images/thumbnails/540/540/detailed/140/Foxeer-Nano-Predator-5-Black-Connector.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    },
+    "cam-dji-o3": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "MyDrone",
+          "url": "https://mydrone.ru/dji-o3-air-unit/",
+          "priceRub": 35357,
+          "title": "Цифровая система DJI O3 Air Unit",
+          "image": "https://mydrone.ru/images/thumbnails/540/540/detailed/123/%D0%A6%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_DJI_O3_Air_Unit.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    },
+    "cam-walksnail-pro": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "iDrone",
+          "url": "https://idrone.ru/shop/fpv/komponenty-dlya-sborki-koptera/videoperedatchiki/cifrovaya-sistema-walksnail-avatar-hd-pro-kit/",
+          "priceRub": 17990,
+          "title": "Цифровая система Walksnail Avatar HD Pro Kit",
+          "image": "https://idrone.ru/images/thumbnails/480/480/detailed/127/1_0ai7-sy.jpeg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    },
+    "vtx-maten-25": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "iDrone",
+          "url": "https://idrone.ru/shop/fpv/komponenty-dlya-sborki-koptera/videoperedatchiki/videoperedatchik-geprc-maten-2-5w-5-8g-vtx/",
+          "priceRub": 4990,
+          "title": "Видеопередатчик GEPRC MATEN 2.5W 5.8G VTX",
+          "image": "https://idrone.ru/images/thumbnails/480/480/detailed/128/maten25w_1.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    },
+    "vtx-maten-10w": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "iDrone",
+          "url": "https://idrone.ru/shop/fpv/komponenty-dlya-sborki-koptera/videoperedatchiki/videoperedatchik-geprc-maten-5-8g-10w-pro/",
+          "priceRub": 14990,
+          "title": "Видеопередатчик GEPRC MATEN 5.8G 10W PRO",
+          "image": "https://idrone.ru/images/thumbnails/480/480/detailed/129/maten5810w_1.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    },
+    "rx-elrs-dual": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "iDrone",
+          "url": "https://idrone.ru/shop/fpv/komponenty-dlya-sborki-koptera/priemniki/priemnik-geprc-elrs-dual-915m-pa500-true-diversity-elrs-915/",
+          "priceRub": 2990,
+          "title": "Приемник GEPRC ELRS DUAL 915M PA500 True Diversity (ELRS 915)",
+          "image": "https://idrone.ru/images/thumbnails/480/480/detailed/129/geprcpa500dual_1.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    },
+    "bat-lion-6s": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "iDrone",
+          "url": "https://idrone.ru/shop/fpv/akkumulyatory/6s-shestibanochnye/akkumulyator-gnb-6s-5000mah-10c-li-ion-21700-50s-xt60/",
+          "priceRub": 5790,
+          "title": "Аккумулятор GNB 6S 5000mAh 10C Li-ion (21700 50S, XT60)",
+          "image": "https://idrone.ru/images/thumbnails/480/480/detailed/127/6s5000.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    },
+    "gps-bn880": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "iDrone",
+          "url": "https://idrone.ru/shop/fpv/komponenty-dlya-sborki-koptera/gps-moduli/gps-modul-geprc-gep-m10/",
+          "priceRub": 2490,
+          "title": "GPS модуль GEPRC GEP-M10",
+          "image": "https://idrone.ru/images/thumbnails/240/240/detailed/129/geprcm10_2.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        },
+        {
+          "store": "MyDrone",
+          "url": "https://mydrone.ru/gps-modul-geprc-gep-m10/",
+          "priceRub": 3099,
+          "title": "GPS-модуль GEPRC GEP-M10",
+          "image": "https://mydrone.ru/images/thumbnails/540/540/detailed/127/GEPRC-GEP-M10-GPS-Module.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    },
+    "radio-tx12": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "iDrone",
+          "url": "https://idrone.ru/shop/fpv/pulty-i-moduli/pulty-upravleniya/pult-radiomaster-tx12-mkii-elrs-2-4/",
+          "priceRub": 14990,
+          "title": "Пульт RadioMaster TX12 MKII (ELRS 2.4)",
+          "image": "https://idrone.ru/images/thumbnails/480/480/detailed/121/radiomaster-tx12-mark-2-radio-controller-elrs.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    },
+    "gog-skyzone": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "MyDrone",
+          "url": "https://mydrone.ru/fpv-video-ochki-skyzone-sky04x-chernyy/",
+          "priceRub": 51460,
+          "title": "FPV видео-очки Skyzone SKY04X V2",
+          "image": "https://mydrone.ru/images/thumbnails/540/540/product/113/fpv-ochki-skyzone-SKY04X-chernye-icon.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    },
+    "ant-foxeer-lol": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "iDrone",
+          "url": "https://idrone.ru/shop/fpv/komponenty-dlya-sborki-koptera/antenny/antenna-foxeer-lollipop-4-plus-5-8g/",
+          "priceRub": 1390,
+          "title": "Антенна Foxeer Lollipop 4 Plus 5.8G",
+          "image": "https://idrone.ru/images/thumbnails/480/480/detailed/128/lollipop4plusmmcx90_1.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        },
+        {
+          "store": "MyDrone",
+          "url": "https://mydrone.ru/antenna-foxeer-lollipop-4-plus-5-8-ggc-rhcp-lhcp/?variation_id=10581",
+          "priceRub": 1768,
+          "title": "Антенна Foxeer Lollipop 4 Plus 5,8 ГГц (RHCP / LHCP)",
+          "image": "https://mydrone.ru/images/thumbnails/540/540/detailed/118/%D0%90%D0%BD%D1%82%D0%B5%D0%BD%D0%BD%D0%B0_Foxeer_Lollipop_4__5.8_00_umpj-56.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    }
+  },
+  "ready": {
+    "rtf-cinelog30": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "MyDrone",
+          "url": "https://mydrone.ru/kvadrokopter-geprc-cinelog30-v3-s-o4-air-unit-pro/",
+          "priceRub": 46139,
+          "title": "Квадрокоптер GEPRC Cinelog30 V3 с O4 Air Unit Pro",
+          "image": "https://mydrone.ru/images/thumbnails/540/540/detailed/135/GEPRC-Cinelog30-V3-O4-Air-Unit-Pro_5rts-vn.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    },
+    "rtf-darkstar25": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "MyDrone",
+          "url": "https://mydrone.ru/kvadrokopter-geprc-darkstar25-s-o4-air-unit-pro/?variation_id=14464",
+          "priceRub": 49875,
+          "title": "Квадрокоптер GEPRC Darkstar25 с O4 Air Unit Pro",
+          "image": "https://mydrone.ru/images/thumbnails/540/540/detailed/143/GEPRC-DarkStar25-O4-Pro-CineWhoop_46da-mk.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    },
+    "rtf-cinelog35": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "MyDrone",
+          "url": "https://mydrone.ru/kvadrokopter-geprc-cinebot35-s-o4-air-unit-pro/",
+          "priceRub": 56757,
+          "title": "Квадрокоптер GEPRC Cinebot35 с O4 Air Unit Pro",
+          "image": "https://mydrone.ru/images/thumbnails/540/540/detailed/140/GEPRC-Cinebot35-O4-Air-Unit-Pro.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    },
+    "rtf-avata2": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "MyDrone",
+          "url": "https://mydrone.ru/dji-avata-2-fly-more-combo-tri-akkumulyatora/",
+          "priceRub": 205775,
+          "title": "Квадрокоптер DJI Avata 2 Fly More Combo (три аккумулятора)",
+          "image": "https://mydrone.ru/images/thumbnails/540/540/detailed/131/%D0%9A%D0%B2%D0%B0%D0%B4%D1%80%D0%BE%D0%BA%D0%BE%D0%BF%D1%82%D0%B5%D1%80_DJI_Avata_2_Fly_More_Combo__%D1%82%D1%80%D0%B8_%D0%B0%D0%BA%D0%BA%D1%83%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D0%B0__00.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    },
+    "rtf-mini4pro": {
+      "updatedAt": "2026-12-06T19:53:26.845Z",
+      "offers": [
+        {
+          "store": "MyDrone",
+          "url": "https://mydrone.ru/dji-mini-4-pro/",
+          "priceRub": 118539,
+          "title": "Квадрокоптер DJI Mini 4 Pro (пульт DJI RC-N2)",
+          "image": "https://mydrone.ru/images/thumbnails/540/540/detailed/127/DJI-Mini-4-Pro-_with-RC-N2_.jpg",
+          "checkedAt": "2026-12-06T19:53:26.845Z"
+        }
+      ]
+    }
+  }
+}

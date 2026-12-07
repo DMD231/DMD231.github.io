@@ -1,7 +1,7 @@
 import type { Category } from './parts';
+import { getLiveImage } from './live';
 
-/** Резервные фото для товаров без точного снимка.
- *  У 28 из 31 товара — точное официальное фото (поле image в parts.ts). */
+/** Резервные фото по категориям. */
 export const categoryImage: Record<Category, { src: string; pos: string; alt: string }> = {
   frame: { src: '/images/build-5.jpg', pos: '50% 40%', alt: 'Рама квадрокоптера' },
   props: { src: '/images/build-5.jpg', pos: '50% 72%', alt: 'Пропеллеры' },
@@ -19,9 +19,17 @@ export const categoryImage: Record<Category, { src: string; pos: string; alt: st
   radio: { src: '/images/workshop.jpg', pos: '50% 72%', alt: 'Пульт управления' },
 };
 
-/** Итоговое фото товара: точное при наличии, иначе резерв категории. */
-export function resolveImage(p: { image?: string; category: Category }): { src: string; pos: string } {
+/** Фото: свежее из магазина, затем точное, затем резерв. */
+export function resolveImage(p: { id?: string; image?: string; category: Category }): { src: string; pos: string } {
+  const live = p.id ? getLiveImage(p.id) : undefined;
+  if (live) return { src: live, pos: '50% 50%' };
   if (p.image) return { src: p.image, pos: '50% 50%' };
   const c = categoryImage[p.category];
   return { src: c.src, pos: c.pos };
+}
+
+/** Фото готового дрона: свежее из магазина или снимок производителя. */
+export function resolveReadyImage(d: { id?: string; image: string }): { src: string; live: boolean } {
+  const live = d.id ? getLiveImage(d.id) : undefined;
+  return { src: live ?? d.image, live: Boolean(live) };
 }

@@ -3,6 +3,8 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "17 3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -29,6 +31,21 @@ jobs:
 
       - name: Install
         run: npm ci
+
+      - name: Restore live image cache
+        uses: actions/cache@v4
+        with:
+          path: public/images/live
+          key: live-images-${{ github.run_id }}
+          restore-keys: |
+            live-images-
+
+      - name: Parse market prices
+        continue-on-error: true
+        env:
+          PRICE_DELAY_MS: 700
+          PRICE_CONCURRENCY: 2
+        run: npm run parse -- --images ${{ github.event_name == 'schedule' && '--force-images' || '' }}
 
       - name: Build static site
         run: npm run build

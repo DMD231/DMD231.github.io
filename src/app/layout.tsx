@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { Unbounded, Manrope, JetBrains_Mono } from "next/font/google";
 import BottomBar from "@/components/BottomBar";
@@ -39,19 +40,19 @@ function Header() {
   return (
     <header className="sticky top-0 z-20 border-b border-[#e4e2dd] bg-[#f6f6f4]/95 backdrop-blur">
       <div className="container-x flex h-14 items-center gap-3 sm:h-[60px] sm:gap-6">
-        <a href="/" className="flex items-center gap-2.5 sm:gap-3">
+        <Link href="/" className="flex items-center gap-2.5 sm:gap-3">
           <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-[#131416] text-[15px] font-bold text-white">С</span>
           <span className="whitespace-nowrap text-[15px] font-bold leading-none tracking-tight">СБОРКА</span>
           <span className="spec-mono hidden text-[10px] uppercase tracking-[0.14em] text-[#676c76] lg:block">fpv · каталог · гайды</span>
-        </a>
+        </Link>
         <nav className="ml-auto hidden items-center gap-1 md:flex">
           {links.map((l) => (
-            <a key={l.href} href={l.href} className="rounded-md px-3 py-2 text-[14px] font-medium text-[#131416] hover:bg-[#e9e8e4]">
+            <Link key={l.href} href={l.href} className="rounded-md px-3 py-2 text-[14px] font-medium text-[#131416] hover:bg-[#e9e8e4]">
               {l.label}
-            </a>
+            </Link>
           ))}
         </nav>
-        <a href="/constructor" className="btn-primary ml-auto hidden !py-2 sm:inline-flex md:ml-0">Собрать дрон</a>
+        <Link href="/constructor" className="btn-primary ml-auto hidden !py-2 sm:inline-flex md:ml-0">Собрать дрон</Link>
       </div>
     </header>
   );
@@ -71,19 +72,19 @@ function Footer() {
         <div>
           <p className="eyebrow">Разделы</p>
           <ul className="mt-3 space-y-2 text-[14px]">
-            <li><a className="hover:underline" href="/constructor">Конструктор</a></li>
-            <li><a className="hover:underline" href="/catalog">Каталог деталей</a></li>
-            <li><a className="hover:underline" href="/guides">Гайды по сборке</a></li>
-            <li><a className="hover:underline" href="/firmware">Прошивки</a></li>
+            <li><Link className="hover:underline" href="/constructor">Конструктор</Link></li>
+            <li><Link className="hover:underline" href="/catalog">Каталог деталей</Link></li>
+            <li><Link className="hover:underline" href="/guides">Гайды по сборке</Link></li>
+            <li><Link className="hover:underline" href="/firmware">Прошивки</Link></li>
           </ul>
         </div>
         <div>
           <p className="eyebrow">Железо</p>
           <ul className="mt-3 space-y-2 text-[14px]">
-            <li><a className="hover:underline" href="/catalog">Рамы 5&quot; / 7&quot; / 65мм</a></li>
-            <li><a className="hover:underline" href="/catalog">Стеки и полетники</a></li>
-            <li><a className="hover:underline" href="/catalog">VTX 2.5–10 Вт</a></li>
-            <li><a className="hover:underline" href="/catalog">ELRS 2.4 / 868</a></li>
+            <li><Link className="hover:underline" href="/catalog">Рамы 5&quot; / 7&quot; / 65мм</Link></li>
+            <li><Link className="hover:underline" href="/catalog">Стеки и полетники</Link></li>
+            <li><Link className="hover:underline" href="/catalog">VTX 2.5–10 Вт</Link></li>
+            <li><Link className="hover:underline" href="/catalog">ELRS 2.4 / 868</Link></li>
           </ul>
         </div>
         <div>
@@ -97,7 +98,7 @@ function Footer() {
       </div>
       <div className="border-t border-[#e4e2dd]">
         <div className="container-x flex flex-col gap-2 py-4 text-[12px] text-[#676c76] md:flex-row md:items-center">
-          <span>© 2026 Сборка. Сделано для пилотов. Фото товаров — официальные сайты производителей.</span>
+          <span>© 2026 Сборка. Сделано для пилотов. Фото товаров: производители и магазины.</span>
           <span className="md:ml-auto spec-mono">Betaflight · INAV · ArduPilot · ELRS</span>
         </div>
       </div>

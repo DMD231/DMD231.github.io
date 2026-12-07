@@ -40,6 +40,16 @@ GitHub Pages, автоматически через `.github/workflows/deploy.ym
 - `src/data/ready.ts` — готовые дроны
 - `src/data/stores.ts` — магазины
 - `src/data/content.ts` — гайды и прошивки
-- Фото товаров — официальные сайты производителей, лежат в `public/images/`
+- Фото товаров — официальные сайты производителей и магазинов, лежат в `public/images/`
+
+## Живые цены
+
+Файлы src/data/live-prices.json и src/data/live-images.json обновляет парсер:
+
+    npm run parse
+    npm run parse:images
+    npm run parse:refresh
+
+Парсер соблюдает robots.txt: магазины с запретом на поиск (FNSmart, Dronextech, CopterTime) не опрашиваются. GitHub Actions запускает обновление ежедневно перед сборкой.
 
 БПЛА тяжелее 150 г — учет в Росавиации. Частоты и мощность VTX — по законодательству РФ.

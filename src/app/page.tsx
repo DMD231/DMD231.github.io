@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { parts } from '@/data/parts';
 import { stores } from '@/data/stores';
 import { SectionHead } from '@/components/ui';
@@ -48,8 +49,8 @@ export default function Home() {
               с ценами магазинов РФ, пошаговые сборки и прошивки — без воды.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href="/constructor" className="btn-accent">Подобрать сборку →</a>
-              <a href="/catalog" className="btn-ghost !border-white/20 !bg-transparent !text-white hover:!border-white">Смотреть каталог</a>
+              <Link href="/constructor" className="btn-accent">Подобрать сборку →</Link>
+              <Link href="/catalog" className="btn-ghost !border-white/20 !bg-transparent !text-white hover:!border-white">Смотреть каталог</Link>
             </div>
             <dl className="mt-10 grid grid-cols-3 gap-4 border-t border-white/15 pt-6">
               <div>
@@ -81,7 +82,7 @@ export default function Home() {
             </figure>
             <div className="col-span-2 flex items-center justify-between rounded-2xl bg-[#ff4d00] px-5 py-4">
               <p className="text-[14px] font-bold">KIT 7″ под ключ — 30 500 ₽</p>
-              <a href="/stores" className="text-[14px] font-bold underline underline-offset-4">Где брать →</a>
+              <Link href="/stores" className="text-[14px] font-bold underline underline-offset-4">Где брать →</Link>
             </div>
           </div>
         </div>
@@ -105,7 +106,7 @@ export default function Home() {
         />
         <div className="mt-8 grid gap-5 md:grid-cols-3">
           {builds.map((b) => (
-            <a key={b.name} href={b.href} className="card card-hover group overflow-hidden">
+            <Link key={b.name} href={b.href} className="card card-hover group overflow-hidden">
               <div className="aspect-[16/10] overflow-hidden">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={b.img} alt={b.name} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.04]" />
@@ -116,7 +117,7 @@ export default function Home() {
                 <p className="mt-1 text-[14px] text-[#6f6e69]">{b.price}</p>
                 <span className="mt-4 inline-flex items-center gap-2 text-[14px] font-bold">Собрать такой <span className="grid h-7 w-7 place-items-center rounded-full bg-[#141412] text-[13px] text-white transition group-hover:bg-[#ff4d00]">→</span></span>
               </div>
-            </a>
+            </Link>
           ))}
         </div>
       </section>
@@ -131,7 +132,7 @@ export default function Home() {
             link={{ href: '/ready', label: 'Все готовые дроны' }}
           />
           <div className="mt-8 grid gap-5 md:grid-cols-3">
-            <a href="/ready" className="card card-hover group overflow-hidden">
+            <Link href="/ready" className="card card-hover group overflow-hidden">
               <div className="aspect-[16/10] overflow-hidden">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src="/images/ready/rtf-mobula6.jpg" alt="Happymodel Mobula6" loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.04]" />
@@ -141,8 +142,8 @@ export default function Home() {
                 <h3 className="h-display mt-2 text-[20px]">Вупы для дома</h3>
                 <p className="mt-1 text-[14px] text-[#6f6e69]">Mobula6 — первый FPV за вечер.</p>
               </div>
-            </a>
-            <a href="/ready" className="card card-hover group overflow-hidden">
+            </Link>
+            <Link href="/ready" className="card card-hover group overflow-hidden">
               <div className="aspect-[16/10] overflow-hidden">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src="/images/ready/rtf-mark5.jpg" alt="GEPRC MARK5" loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.04]" />
@@ -152,8 +153,8 @@ export default function Home() {
                 <h3 className="h-display mt-2 text-[20px]">GEPRC из коробки</h3>
                 <p className="mt-1 text-[14px] text-[#6f6e69]">MARK5, MOZ7, Cinebot — летай сразу.</p>
               </div>
-            </a>
-            <a href="/ready" className="card card-hover group overflow-hidden">
+            </Link>
+            <Link href="/ready" className="card card-hover group overflow-hidden">
               <div className="aspect-[16/10] overflow-hidden">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src="/images/ready/rtf-mini4pro.jpg" alt="DJI Mini 4 Pro" loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.04]" />
@@ -163,7 +164,7 @@ export default function Home() {
                 <h3 className="h-display mt-2 text-[20px]">DJI для съемки</h3>
                 <p className="mt-1 text-[14px] text-[#6f6e69]">Avata 2, Mini 4 Pro, Mavic 3 Pro.</p>
               </div>
-            </a>
+            </Link>
           </div>
         </div>
       </section>
@@ -190,8 +191,8 @@ export default function Home() {
               ))}
             </ol>
             <div className="mt-6 flex flex-wrap gap-3">
-              <a href="/guides" className="btn-primary">Читать гайды</a>
-              <a href="/firmware" className="btn-ghost">Прошивки</a>
+              <Link href="/guides" className="btn-primary">Читать гайды</Link>
+              <Link href="/firmware" className="btn-ghost">Прошивки</Link>
             </div>
           </div>
           <div>
